@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>🎄 Weihnachtsseite</title>
+
+<style>
+  html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+  }
+
+  body {
+    background: #b30000;
+    font-family: Arial, sans-serif;
+  }
+
+  /* VOLLBILDSCHIRM-ZENTRIERUNG */
+  .center-screen {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .card {
+    background: #fffaf0;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+  }
+
+  h1 {
+    color: #b30000;
+    margin-bottom: 15px;
+  }
+
+  p {
+    margin-bottom: 30px;
+  }
+
+  /* BUTTON – UNZERSTÖRBAR MITTIG */
+  .button-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .main-button {
+    padding: 22px 55px;
+    font-size: 22px;
+    border-radius: 60px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #2e8b57, #3cb371);
+    color: white;
+    font-weight: bold;
+  }
+
+  .main-button:hover {
+    transform: scale(1.07);
+  }
+</style>
+</head>
+
+<body>
+
+<div class="center-screen">
+  <div class="card">
+    <h1>🎅 Frohe Weihnachten!</h1>
+    <p>Hier geht’s zu deinem Geschenk 🎁</p>
+
+    <div class="button-wrapper">
+      <button class="main-button"
+        onclick="window.location.href='https://docs.google.com/spreadsheets/d/1-VkqbFlfhEOYBo6M0LGX9f5aE4HQsKF3-TjmWeUITws/edit?usp=sharing';">
+        🎄 Öffnen
+      </button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
